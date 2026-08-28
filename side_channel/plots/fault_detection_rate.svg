@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="420" viewBox="0 0 700 420" style="background-color:#ffffff; font-family:Arial,sans-serif;">
+<text x="350.0" y="35" text-anchor="middle" font-size="16" font-weight="bold" fill="#2c3e50">RTL Output Corruption Rate by Fault Model</text>
+<line x1="80" y1="360.0" x2="660" y2="360.0" stroke="#ecf0f1" stroke-width="1.5"/>
+<text x="70" y="364.0" text-anchor="end" font-size="11" fill="#7f8c8d">0.0%</text>
+<line x1="80" y1="300.0" x2="660" y2="300.0" stroke="#ecf0f1" stroke-width="1.5"/>
+<text x="70" y="304.0" text-anchor="end" font-size="11" fill="#7f8c8d">20.0%</text>
+<line x1="80" y1="240.0" x2="660" y2="240.0" stroke="#ecf0f1" stroke-width="1.5"/>
+<text x="70" y="244.0" text-anchor="end" font-size="11" fill="#7f8c8d">40.0%</text>
+<line x1="80" y1="180.0" x2="660" y2="180.0" stroke="#ecf0f1" stroke-width="1.5"/>
+<text x="70" y="184.0" text-anchor="end" font-size="11" fill="#7f8c8d">60.0%</text>
+<line x1="80" y1="120.0" x2="660" y2="120.0" stroke="#ecf0f1" stroke-width="1.5"/>
+<text x="70" y="124.0" text-anchor="end" font-size="11" fill="#7f8c8d">80.0%</text>
+<line x1="80" y1="60.0" x2="660" y2="60.0" stroke="#ecf0f1" stroke-width="1.5"/>
+<text x="70" y="64.0" text-anchor="end" font-size="11" fill="#7f8c8d">100.0%</text>
+<line x1="80" y1="360" x2="660" y2="360" stroke="#34495e" stroke-width="2"/>
+<line x1="80" y1="60" x2="80" y2="360" stroke="#34495e" stroke-width="2"/>
+<rect x="138.0" y="60.0" width="120.83333333333331" height="300.0" fill="#3498db" rx="3" stroke="#2c3e50" stroke-width="1"/>
+<text x="198.41666666666666" y="54.0" text-anchor="middle" font-size="10" font-weight="bold" fill="#2c3e50">100.0%</text>
+<text x="198.41666666666666" y="380" text-anchor="middle" font-size="11" fill="#2c3e50">bit_flip</text>
+<rect x="331.33333333333337" y="219.375" width="120.83333333333331" height="140.625" fill="#2ecc71" rx="3" stroke="#2c3e50" stroke-width="1"/>
+<text x="391.75" y="213.375" text-anchor="middle" font-size="10" font-weight="bold" fill="#2c3e50">46.9%</text>
+<text x="391.75" y="380" text-anchor="middle" font-size="11" fill="#2c3e50">stuck_at_0</text>
+<rect x="524.6666666666666" y="200.625" width="120.83333333333331" height="159.375" fill="#e74c3c" rx="3" stroke="#2c3e50" stroke-width="1"/>
+<text x="585.0833333333333" y="194.625" text-anchor="middle" font-size="10" font-weight="bold" fill="#2c3e50">53.1%</text>
+<text x="585.0833333333333" y="380" text-anchor="middle" font-size="11" fill="#2c3e50">stuck_at_1</text>
+<text x="350.0" y="405" text-anchor="middle" font-size="12" font-weight="bold" fill="#34495e">Fault Model Type</text>
+<text x="25" y="210.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#34495e" transform="rotate(-90 25 210.0)">Corruption Rate (%)</text>
+</svg>

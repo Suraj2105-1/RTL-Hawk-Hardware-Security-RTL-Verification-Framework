@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="420" viewBox="0 0 750 420" style="background-color:#ffffff; font-family:Arial,sans-serif;">
+<text x="375.0" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#2c3e50">Measurements to Disclose (MTD) CPA Scaling Analysis</text>
+<line x1="80" y1="360.0" x2="710" y2="360.0" stroke="#ecf0f1" stroke-width="1.5"/>
+<text x="70" y="364.0" text-anchor="end" font-size="11" fill="#7f8c8d">0.0</text>
+<line x1="80" y1="298.0" x2="710" y2="298.0" stroke="#ecf0f1" stroke-width="1.5"/>
+<text x="70" y="302.0" text-anchor="end" font-size="11" fill="#7f8c8d">0.2</text>
+<line x1="80" y1="236.0" x2="710" y2="236.0" stroke="#ecf0f1" stroke-width="1.5"/>
+<text x="70" y="240.0" text-anchor="end" font-size="11" fill="#7f8c8d">0.4</text>
+<line x1="80" y1="173.99999999999997" x2="710" y2="173.99999999999997" stroke="#ecf0f1" stroke-width="1.5"/>
+<text x="70" y="177.99999999999997" text-anchor="end" font-size="11" fill="#7f8c8d">0.6</text>
+<line x1="80" y1="112.0" x2="710" y2="112.0" stroke="#ecf0f1" stroke-width="1.5"/>
+<text x="70" y="116.0" text-anchor="end" font-size="11" fill="#7f8c8d">0.8</text>
+<line x1="80" y1="50.0" x2="710" y2="50.0" stroke="#ecf0f1" stroke-width="1.5"/>
+<text x="70" y="54.0" text-anchor="end" font-size="11" fill="#7f8c8d">1.0</text>
+<line x1="80" y1="360" x2="710" y2="360" stroke="#34495e" stroke-width="2"/>
+<line x1="80" y1="50" x2="80" y2="360" stroke="#34495e" stroke-width="2"/>
+<text x="80.0" y="380" text-anchor="middle" font-size="11" fill="#34495e">50</text>
+<text x="206.0" y="380" text-anchor="middle" font-size="11" fill="#34495e">100</text>
+<text x="332.0" y="380" text-anchor="middle" font-size="11" fill="#34495e">250</text>
+<text x="458.0" y="380" text-anchor="middle" font-size="11" fill="#34495e">500</text>
+<text x="584.0" y="380" text-anchor="middle" font-size="11" fill="#34495e">1000</text>
+<text x="710.0" y="380" text-anchor="middle" font-size="11" fill="#34495e">2000</text>
+<polyline points="80.0,59.67388395445744 206.0,60.92037366425956 332.0,58.15018045877787 458.0,58.73065575509065 584.0,58.62978483388173 710.0,57.93115320555097" fill="none" stroke="#27ae60" stroke-width="3"/>
+<polyline points="80.0,59.67388395445744 206.0,60.92037366425956 332.0,63.34431978668397 458.0,65.84841358270126 584.0,65.95324021687378 710.0,66.19240900172127" fill="none" stroke="#e74c3c" stroke-width="2" stroke-dasharray="5,5"/>
+<circle cx="80.0" cy="59.67388395445744" r="5" fill="#27ae60" stroke="#ffffff" stroke-width="1.5"/>
+<text x="80.0" y="51.67388395445744" text-anchor="middle" font-size="10" font-weight="bold" fill="#27ae60">0.97</text>
+<circle cx="206.0" cy="60.92037366425956" r="5" fill="#27ae60" stroke="#ffffff" stroke-width="1.5"/>
+<text x="206.0" y="52.92037366425956" text-anchor="middle" font-size="10" font-weight="bold" fill="#27ae60">0.96</text>
+<circle cx="332.0" cy="58.15018045877787" r="5" fill="#27ae60" stroke="#ffffff" stroke-width="1.5"/>
+<text x="332.0" y="50.15018045877787" text-anchor="middle" font-size="10" font-weight="bold" fill="#27ae60">0.97</text>
+<circle cx="458.0" cy="58.73065575509065" r="5" fill="#27ae60" stroke="#ffffff" stroke-width="1.5"/>
+<text x="458.0" y="50.73065575509065" text-anchor="middle" font-size="10" font-weight="bold" fill="#27ae60">0.97</text>
+<circle cx="584.0" cy="58.62978483388173" r="5" fill="#27ae60" stroke="#ffffff" stroke-width="1.5"/>
+<text x="584.0" y="50.62978483388173" text-anchor="middle" font-size="10" font-weight="bold" fill="#27ae60">0.97</text>
+<circle cx="710.0" cy="57.93115320555097" r="5" fill="#27ae60" stroke="#ffffff" stroke-width="1.5"/>
+<text x="710.0" y="49.93115320555097" text-anchor="middle" font-size="10" font-weight="bold" fill="#27ae60">0.97</text>
+<circle cx="80.0" cy="59.67388395445744" r="4" fill="#e74c3c"/>
+<circle cx="206.0" cy="60.92037366425956" r="4" fill="#e74c3c"/>
+<circle cx="332.0" cy="63.34431978668397" r="4" fill="#e74c3c"/>
+<circle cx="458.0" cy="65.84841358270126" r="4" fill="#e74c3c"/>
+<circle cx="584.0" cy="65.95324021687378" r="4" fill="#e74c3c"/>
+<circle cx="710.0" cy="66.19240900172127" r="4" fill="#e74c3c"/>
+<circle cx="100" cy="70" r="5" fill="#27ae60"/>
+<text x="115" y="74" font-size="11" fill="#2c3e50">True Key Peak Correlation |r|</text>
+<line x1="290" y1="70" x2="315" y2="70" stroke="#e74c3c" stroke-width="2" stroke-dasharray="4,4"/>
+<text x="325" y="74" font-size="11" fill="#2c3e50">Highest Ghost Candidate Correlation</text>
+<text x="375.0" y="410" text-anchor="middle" font-size="12" font-weight="bold" fill="#34495e">Trace Count (Measurements / N)</text>
+<text x="25" y="205.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#34495e" transform="rotate(-90 25 205.0)">Pearson Correlation |r|</text>
+</svg>

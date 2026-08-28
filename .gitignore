@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Simulation Artifacts & Temp files
+simulation/*.vcd
+simulation/*.vvp
+simulation/crypto_sim
+*.log
+
+# OS artifacts
+.DS_Store
+Thumbs.db

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="420" viewBox="0 0 700 420" style="background-color:#ffffff; font-family:Arial,sans-serif;">
+<text x="350.0" y="35" text-anchor="middle" font-size="16" font-weight="bold" fill="#2c3e50">RTL Fault Sensitivity by State Bit (Hamming Distance)</text>
+<line x1="80" y1="360.0" x2="660" y2="360.0" stroke="#ecf0f1" stroke-width="1.5"/>
+<text x="70" y="364.0" text-anchor="end" font-size="11" fill="#7f8c8d">0.0</text>
+<line x1="80" y1="300.0" x2="660" y2="300.0" stroke="#ecf0f1" stroke-width="1.5"/>
+<text x="70" y="304.0" text-anchor="end" font-size="11" fill="#7f8c8d">0.4</text>
+<line x1="80" y1="240.0" x2="660" y2="240.0" stroke="#ecf0f1" stroke-width="1.5"/>
+<text x="70" y="244.0" text-anchor="end" font-size="11" fill="#7f8c8d">0.8</text>
+<line x1="80" y1="180.0" x2="660" y2="180.0" stroke="#ecf0f1" stroke-width="1.5"/>
+<text x="70" y="184.0" text-anchor="end" font-size="11" fill="#7f8c8d">1.2</text>
+<line x1="80" y1="120.00000000000003" x2="660" y2="120.00000000000003" stroke="#ecf0f1" stroke-width="1.5"/>
+<text x="70" y="124.00000000000003" text-anchor="end" font-size="11" fill="#7f8c8d">1.7</text>
+<line x1="80" y1="60.0" x2="660" y2="60.0" stroke="#ecf0f1" stroke-width="1.5"/>
+<text x="70" y="64.0" text-anchor="end" font-size="11" fill="#7f8c8d">2.1</text>
+<line x1="80" y1="360" x2="660" y2="360" stroke="#34495e" stroke-width="2"/>
+<line x1="80" y1="60" x2="80" y2="360" stroke="#34495e" stroke-width="2"/>
+<rect x="101.75" y="264.0" width="45.3125" height="95.99999999999999" fill="#3498db" rx="3" stroke="#2c3e50" stroke-width="1"/>
+<text x="124.40625" y="258.0" text-anchor="middle" font-size="10" font-weight="bold" fill="#2c3e50">0.67</text>
+<text x="124.40625" y="380" text-anchor="middle" font-size="11" fill="#2c3e50">Bit 0</text>
+<rect x="174.25" y="264.0" width="45.3125" height="95.99999999999999" fill="#2ecc71" rx="3" stroke="#2c3e50" stroke-width="1"/>
+<text x="196.90625" y="258.0" text-anchor="middle" font-size="10" font-weight="bold" fill="#2c3e50">0.67</text>
+<text x="196.90625" y="380" text-anchor="middle" font-size="11" fill="#2c3e50">Bit 1</text>
+<rect x="246.75" y="264.0" width="45.3125" height="95.99999999999999" fill="#e74c3c" rx="3" stroke="#2c3e50" stroke-width="1"/>
+<text x="269.40625" y="258.0" text-anchor="middle" font-size="10" font-weight="bold" fill="#2c3e50">0.67</text>
+<text x="269.40625" y="380" text-anchor="middle" font-size="11" fill="#2c3e50">Bit 2</text>
+<rect x="319.25" y="264.0" width="45.3125" height="95.99999999999999" fill="#f39c12" rx="3" stroke="#2c3e50" stroke-width="1"/>
+<text x="341.90625" y="258.0" text-anchor="middle" font-size="10" font-weight="bold" fill="#2c3e50">0.67</text>
+<text x="341.90625" y="380" text-anchor="middle" font-size="11" fill="#2c3e50">Bit 3</text>
+<rect x="391.75" y="264.0" width="45.3125" height="95.99999999999999" fill="#9b59b6" rx="3" stroke="#2c3e50" stroke-width="1"/>
+<text x="414.40625" y="258.0" text-anchor="middle" font-size="10" font-weight="bold" fill="#2c3e50">0.67</text>
+<text x="414.40625" y="380" text-anchor="middle" font-size="11" fill="#2c3e50">Bit 4</text>
+<rect x="464.25" y="120.00000000000003" width="45.3125" height="239.99999999999997" fill="#1abc9c" rx="3" stroke="#2c3e50" stroke-width="1"/>
+<text x="486.90625" y="114.00000000000003" text-anchor="middle" font-size="10" font-weight="bold" fill="#2c3e50">1.67</text>
+<text x="486.90625" y="380" text-anchor="middle" font-size="11" fill="#2c3e50">Bit 5</text>
+<rect x="536.75" y="264.0" width="45.3125" height="95.99999999999999" fill="#e67e22" rx="3" stroke="#2c3e50" stroke-width="1"/>
+<text x="559.40625" y="258.0" text-anchor="middle" font-size="10" font-weight="bold" fill="#2c3e50">0.67</text>
+<text x="559.40625" y="380" text-anchor="middle" font-size="11" fill="#2c3e50">Bit 6</text>
+<rect x="609.25" y="264.0" width="45.3125" height="95.99999999999999" fill="#34495e" rx="3" stroke="#2c3e50" stroke-width="1"/>
+<text x="631.90625" y="258.0" text-anchor="middle" font-size="10" font-weight="bold" fill="#2c3e50">0.67</text>
+<text x="631.90625" y="380" text-anchor="middle" font-size="11" fill="#2c3e50">Bit 7</text>
+<text x="350.0" y="405" text-anchor="middle" font-size="12" font-weight="bold" fill="#34495e">Faulted State Bit</text>
+<text x="25" y="210.0" text-anchor="middle" font-size="12" font-weight="bold" fill="#34495e" transform="rotate(-90 25 210.0)">Average Hamming Distance</text>
+</svg>
