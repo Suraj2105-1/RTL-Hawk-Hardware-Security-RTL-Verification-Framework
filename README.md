@@ -162,7 +162,3 @@ python side_channel/correlation.py
 
 ---
 
-## Author
-**Suraj Mudenur**  
-*B.Tech – Mathematics & Computing*  
-Interested in hardware security, RTL verification, formal methods, and secure system design.
